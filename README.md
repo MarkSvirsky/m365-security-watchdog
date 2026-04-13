@@ -1,6 +1,6 @@
 # M365 Security Watchdog 🛡️
 
-A containerized microservice built to continuously monitor Microsoft 365 (Entra ID) for legacy MFA vulnerabilities. 
+A containerized microservice built to continuously monitor Microsoft 365 (Entra ID) for legacy MFA user's status. 
 
 ## Architecture
 * **Scripting:** PowerShell 
